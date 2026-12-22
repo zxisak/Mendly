@@ -1,0 +1,27 @@
+name: Something else broke
+description: Setup, model loading, shortcuts, dictation or another part of Mendly stopped working.
+body:
+- type: markdown
+  attributes:
+    value: Make up an example. Keep your own text, recordings and API keys out of the post. If you found a security problem, contact me privately. Keep the details out of this thread.
+- type: textarea
+  id: steps
+  attributes:
+    label: Where did you get stuck?
+    description: What did you try, and what happened next? If there was an error, describe it in your own words.
+  validations:
+    required: true
+- type: input
+  id: version
+  attributes:
+    label: Which version of Mendly did you try?
+    description: Check About if the app opens.
+  validations:
+    required: false
+- type: input
+  id: windows
+  attributes:
+    label: Which Windows version and model are you using?
+    description: Include the graphics card if a model won’t load.
+  validations:
+    required: false

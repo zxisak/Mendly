@@ -1,0 +1,11 @@
+body:
+- type: markdown
+  attributes:
+    value: Make up an example. Keep your own text, recordings and API keys out of the post. If you found a security problem, contact me privately. Keep the details out of this thread.
+- type: textarea
+  id: topic
+  attributes:
+    label: What changed in Mendly?
+    description: Which action changed? Does anyone need to update a model or shortcut?
+  validations:
+    required: true

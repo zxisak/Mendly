@@ -1,0 +1,27 @@
+name: Keyboard or screen reader problem
+description: A control is hard to reach, read or use.
+body:
+- type: markdown
+  attributes:
+    value: Make up an example. Keep your own text, recordings and API keys out of the post. If you found a security problem, contact me privately. Keep the details out of this thread.
+- type: textarea
+  id: where
+  attributes:
+    label: Which control were you trying to use?
+    description: For example, “After I undo a change, Tab takes me back to the first word.”
+  validations:
+    required: true
+- type: textarea
+  id: tool
+  attributes:
+    label: What keys or assistive tools did you use?
+    description: What did you hear or see? What should have happened?
+  validations:
+    required: true
+- type: input
+  id: version
+  attributes:
+    label: Which version of Mendly are you using?
+    description: You can find it in About.
+  validations:
+    required: true

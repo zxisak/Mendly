@@ -1,0 +1,11 @@
+body:
+- type: markdown
+  attributes:
+    value: Make up an example. Keep your own text, recordings and API keys out of the post. If you found a security problem, contact me privately. Keep the details out of this thread.
+- type: textarea
+  id: topic
+  attributes:
+    label: What would save you a step when you write?
+    description: A made-up example is enough.
+  validations:
+    required: true

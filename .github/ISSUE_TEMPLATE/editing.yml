@@ -1,0 +1,27 @@
+name: A text edit went wrong
+description: Proofread missed a change, undo removed too much or the result lost its formatting.
+body:
+- type: markdown
+  attributes:
+    value: Make up an example. Keep your own text, recordings and API keys out of the post. If you found a security problem, contact me privately. Keep the details out of this thread.
+- type: textarea
+  id: example
+  attributes:
+    label: Can you show it with a made-up sentence?
+    description: Which action did you use? Show what you got back and what you expected.
+  validations:
+    required: true
+- type: input
+  id: model
+  attributes:
+    label: Which language and model did you use?
+    description: Skip this if you’re unsure.
+  validations:
+    required: false
+- type: input
+  id: version
+  attributes:
+    label: Which version of Mendly are you using?
+    description: You can find it in About.
+  validations:
+    required: true

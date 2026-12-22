@@ -1,0 +1,11 @@
+body:
+- type: markdown
+  attributes:
+    value: Make up an example. Keep your own text, recordings and API keys out of the post. If you found a security problem, contact me privately. Keep the details out of this thread.
+- type: textarea
+  id: topic
+  attributes:
+    label: What are you trying to do in Mendly?
+    description: Tell me which action you picked and where you got stuck.
+  validations:
+    required: true

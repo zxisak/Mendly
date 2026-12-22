@@ -1,6 +1,9 @@
-<!-- Make up an example. Keep your own text, recordings and API keys out of the post. For a security fix, contact me privately before opening a pull request. -->
+<!-- This pull request will be public. Use a made-up sentence. Leave out your own text, recordings and API keys.
+For a security fix, report the problem privately first.
+https://github.com/zxisak/Mendly/security/advisories/new
+-->
 
-## What changed for someone using Mendly?
+## What did you change in Mendly and why?
 
 ## How did you test it?
 

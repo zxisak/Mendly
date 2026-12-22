@@ -1,11 +1,14 @@
 body:
 - type: markdown
   attributes:
-    value: Make up an example. Keep your own text, recordings and API keys out of the post. If you found a security problem, contact me privately. Keep the details out of this thread.
+    value: |-
+      **This is public.** [Report security problems privately](https://github.com/zxisak/Mendly/security/advisories/new).
+
+      Use a made-up sentence. Leave out your own text, recordings and API keys.
 - type: textarea
   id: topic
   attributes:
-    label: What’s on your mind about Mendly?
+    label: How does Mendly handle the way you write?
     description: If a particular model or language matters, mention it.
   validations:
     required: true
